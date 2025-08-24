@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .header {
+            width: 100%;
+            text-align: center;
+            background-color: #f1f1f1;
+            display: grid;
+            place-items: center;
+            /* يخلي النص في النص أفقي ورأسي */
+            height: 275px;
+        }
+
+        p {
+            text-align: center;
+        }
+
+        .row {
+            display: flex;
+        }
+
+        .column1 {
+            width: 33.3%;
+            height: 230px;
+            background-color: #aaa;
+            padding-left: 7px;
+            padding-top: 6px;
+        }
+
+        .column2 {
+            width: 33.3%;
+            height: 230px;
+            background-color: #bbb;
+            padding-left: 7px;
+            padding-top: 6px;
+        }
+
+        .column3 {
+            width: 33.3%;
+            height: 230px;
+            background-color: #ccc;
+            padding-left: 7px;
+            padding-top: 6px;
+        }
+
+        .footer {
+            background-color: #f1f1f1;
+            display: grid;
+            place-items: center;
+            height: 65px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1> Header </h1>
+    </div>
+
+    <div class="row">
+        <div class="column1"> column </div>
+        <div class="column2"> column </div>
+        <div class="column3"> column </div>
+    </div>
+
+    <div class="footer">
+        <p> Footer </p>
+    </div>
+
+</body>
+
+</html>
