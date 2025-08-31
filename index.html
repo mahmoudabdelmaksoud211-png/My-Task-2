@@ -1,78 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
-        .header {
-            width: 100%;
-            text-align: center;
-            background-color: #f1f1f1;
+        nav a {
             display: grid;
-            place-items: center;
-            /* يخلي النص في النص أفقي ورأسي */
-            height: 275px;
         }
-
-        p {
-            text-align: center;
+        .side {
+            background-color: black;
+            width: 200px;
+            padding-left: 20px;
+            height: 560px;
+            padding-top: 15px;
         }
-
-        .row {
-            display: flex;
-        }
-
-        .column1 {
-            width: 33.3%;
-            height: 230px;
-            background-color: #aaa;
-            padding-left: 7px;
-            padding-top: 6px;
-        }
-
-        .column2 {
-            width: 33.3%;
-            height: 230px;
-            background-color: #bbb;
-            padding-left: 7px;
-            padding-top: 6px;
-        }
-
-        .column3 {
-            width: 33.3%;
-            height: 230px;
-            background-color: #ccc;
-            padding-left: 7px;
-            padding-top: 6px;
-        }
-
-        .footer {
-            background-color: #f1f1f1;
-            display: grid;
-            place-items: center;
-            height: 65px;
+        .link {
+            margin-bottom: 30px;
+            text-decoration: none;
+            color: white;
         }
     </style>
 </head>
-
 <body>
-
-    <div class="header">
-        <h1> Header </h1>
-    </div>
-
-    <div class="row">
-        <div class="column1"> column </div>
-        <div class="column2"> column </div>
-        <div class="column3"> column </div>
-    </div>
-
-    <div class="footer">
-        <p> Footer </p>
+    
+    <div class="main">
+        <div class="side">
+            <nav>
+                <a class="link" href="#"> Link </a>
+                <a class="link" href="#"> Link </a>
+                <a class="link" href="#"> Link </a>
+            </nav>
+        </div>
+        <div class="section">
+            <h1></h1>
+            <p></p>
+        </div>
     </div>
 
 </body>
-
 </html>
